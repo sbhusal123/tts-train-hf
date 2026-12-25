@@ -1,0 +1,20 @@
+[project]
+name = "nepali-tts-finetune"
+version = "0.1.0"
+description = "QLoRA fine-tuning of nepalgetonline/ngo-nepali-tts-v1 (Qwen3-TTS 0.6B) on unseen OpenSLR 43 Nepali speech (<= 5 GB VRAM)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "torchaudio",
+    "transformers>=4.46.0",
+    "accelerate>=1.0.0",
+    "peft>=0.13.0",
+    "bitsandbytes>=0.44.0",
+    "qwen-tts",
+    "soundfile>=0.12.1",
+    "librosa>=0.10.2",
+    "scipy>=1.13.0",
+    "numpy>=1.26.0",
+    "tensorboard>=2.17.0",
+]
